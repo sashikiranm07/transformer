@@ -1,0 +1,204 @@
+MedCodeId,is_new_phenotype,desc
+19773013.0,new,Consultation
+51268016.0,new,Neutrophil count
+64168014.0,Hypertension,Hypertensive disease
+70669012.0,new,Basophil count
+94884017.0,Myocardial Infarction,Acute myocardial infarction
+99042012.0,Hypertension,Essential hypertension
+100716012.0,new,Body mass index
+102928018.0,new,Platelet count
+112567012.0,new,Monocyte count
+119575019.0,new,Eosinophil count
+124165010.0,new,Lymphocyte count
+142934010.0,new,Influenza vaccination
+185189016.0,new,Urine culture
+197761014.0,Diabetes,Type 2 diabetes mellitus
+216602012.0,new,Serum CRP (C reactive protein) level
+250374013.0,Smoking Status,Current non-smoker
+250469016.0,new,Mobile in home
+250603010.0,new,District nurse attends
+253669010.0,new,Standing height
+253677014.0,new,Body weight
+254020017.0,new,Pulse rate
+254038019.0,new,O/E - pulse rhythm regular
+254063019.0,new,O/E - blood pressure reading
+257239012.0,new,Nucleated red blood cell count
+257472014.0,new,International normalised ratio
+258906017.0,new,Serum bilirubin level
+259037014.0,new,Corrected serum calcium level
+259229012.0,Cholesterol screening,Serum cholesterol raised
+259232010.0,Cholesterol screening,Serum high density lipoprotein cholesterol level
+259233017.0,Cholesterol screening,Serum low density lipoprotein cholesterol level
+259250015.0,Cholesterol screening,Total cholesterol:HDL (high density lipoprotein) ratio
+259518014.0,new,Bone profile
+259598013.0,new,Plasma fasting glucose level
+259790016.0,new,Urine glucose test negative
+259803019.0,new,Urine protein test negative
+264917013.0,new,Warfarin monitoring NOS
+265445015.0,new,Influenza vaccination consent given
+265464014.0,new,Adult screening
+265637019.0,new,Patient review
+278130018.0,new,Serum albumin level
+279462018.0,Cholesterol screening,High density lipoprotein/total cholesterol ratio
+282155011.0,new,Dressing of wound
+282559011.0,new,Informed consent for procedure
+282653015.0,new,Medication review
+282730013.0,new,Medication requested
+282764012.0,new,Repeated prescription
+283022014.0,new,Had a chat to patient
+283512014.0,new,Referral for further care
+283762019.0,new,Follow-up arranged NOS
+284446019.0,new,Serum sodium level
+285185014.0,new,Seen in GP's surgery
+285214011.0,new,Seen in ophthalmology clinic
+285252012.0,new,Seen in orthopaedic clinic
+285281013.0,new,Seen by practice nurse
+285313019.0,new,Seen by practice phlebotomist
+285327012.0,new,Telephone encounter
+301485011.0,new,Asthma
+312729010.0,new,Musculoskeletal and connective tissue disorder
+338608011.0,Smoking Status,Smoking cessation advice
+373221019.0,new,Packed cell volume
+373708010.0,new,Serum aspartate aminotransferase level
+375550011.0,new,Urea and electrolytes level
+380389013.0,Serum creatinine tests,Serum creatinine level
+397732011.0,Smoking Status,Never smoked tobacco
+397862012.0,new,General symptoms
+401539014.0,new,Warfarin monitoring
+405043012.0,new,Letter from specialist
+405044018.0,new,Did not attend - no reason
+405410017.0,new,Large unstained cells
+409688019.0,new,Serum urea level
+410330010.0,new,Drug therapy discontinued
+411633013.0,new,Letter from consultant
+448254011.0,new,Seen by nurse
+452036019.0,new,Letter encounter
+457223015.0,new,Blood sample taken
+457336018.0,new,Serum TSH (thyroid stimulating hormone) level
+457954013.0,Type 2 Diabetes (Hba1C Test Codes),HbA1c level (Diabetes Control and Complications Trial aligned)
+457958011.0,new,Serum free T4 level
+457965015.0,new,Serum total bilirubin level
+457982018.0,new,Serum GGT (gamma-glutamyl transferase) level
+458156012.0,Serum creatinine tests,Plasma creatinine level
+458249011.0,Cholesterol screening,Serum cholesterol/high density lipoprotein ratio
+458313013.0,Cholesterol screening,Plasma HDL (high density lipoprotein) cholesterol level
+458905016.0,new,Medication review done
+460160012.0,new,Influenza vaccination invitation letter sent
+460175016.0,new,Exposure to viral disease
+475431013.0,new,Chronic obstructive pulmonary disease
+480355011.0,new,Serum electrolytes level
+1212385013.0,new,Discharge summary
+1219389018.0,Serum creatinine tests,Laboratory test observable
+1221271018.0,new,Alcohol consumption
+1476245018.0,new,Target international normalised ratio
+1484987016.0,new,Plasma sodium level
+1484993012.0,new,Plasma potassium level
+1485178017.0,new,Medication review without patient
+1488342016.0,new,Result
+1488764011.0,Cholesterol screening,Calculated LDL (low density lipoprotein) cholesterol level
+1495289019.0,new,Liver function test
+1776384018.0,new,Prothrombin time
+1780456010.0,new,Telephone triage encounter
+1783521010.0,new,Haematocrit
+2159927013.0,new,Patient understands why taking all medication
+2478443019.0,Cholesterol screening,Serum total cholesterol level
+2534664018.0,Ischaemic Heart Disease,Ischaemic heart disease
+2548615018.0,new,Administrative procedure
+2548858016.0,new,Prescription collected by pharmacy
+2549522012.0,new,Prescription collected by patient
+2552822014.0,new,Mean platelet volume
+2554129018.0,new,Past medical history
+2692160011.0,new,Patient mobile telephone number
+14941000000113.0,new,Letter sent to patient
+15171000000115.0,new,Incoming mail NOS
+15291000000114.0,new,Patient encounter procedure
+17611000000112.0,new,Administration
+21511000000114.0,new,Patient encounter administration data
+34011000000116.0,new,Letter from outside agency
+62251000000110.0,new,Scanned document
+62921000000111.0,new,Item held as scanned document
+63301000000111.0,new,Referral letter
+63521000000111.0,new,Image (document)
+74961000006113.0,new,Urine albumin:creatinine ratio
+75441000006115.0,new,Urine creatinine level
+87901000000115.0,new,Comment note
+96961000006113.0,new,Total alkaline phosphatase level
+98461000006116.0,new,Total white cell count
+101361000006114.0,new,Thyroid function test
+114311000006111.0,new,Systolic arterial pressure
+128011000000115.0,new,ALT/SGPT serum level
+128091000000112.0,new,Blood glucose level
+129761000000114.0,Type 2 Diabetes (Hba1C Test Codes),Haemoglobin A1c level
+132851000000110.0,new,Renal profile
+134471000000110.0,new,Plasma glucose level
+137851000000113.0,new,Medication review with patient
+143411000006111.0,new,Disorder of skin and/or subcutaneous tissue
+143821000006118.0,new,Serum ferritin level
+143841000006113.0,new,Serum folate level
+144011000006117.0,new,Serum globulin level
+144231000006118.0,new,Serum inorganic phosphate level
+144451000006114.0,Cholesterol screening,Serum lipids level
+144821000006115.0,new,Serum potassium level
+145421000006116.0,new,Serum total protein
+145471000006115.0,Cholesterol screening,Serum triglycerides level
+145701000006116.0,new,Serum vitamin B12 level
+150381000006115.0,new,Serum alkaline phosphatase level
+150741000006110.0,new,Serum bicarbonate level
+150871000006111.0,new,Serum calcium level
+150891000006112.0,new,Serum chloride level
+150921000006118.0,Cholesterol screening,Serum cholesterol level
+156231000006114.0,new,Screening procedure
+173141000006118.0,new,Repeat prescription
+183211000006119.0,new,Red blood cell count
+187341000000114.0,new,Red blood cell distribution width
+213601000006118.0,new,Predicted peak flow
+236671000006112.0,new,Peak expiratory flow rate
+238331000006117.0,new,Percentage basophils
+238411000006118.0,new,Percentage lymphocytes
+240851000006117.0,new,Dietary advice
+240861000006115.0,new,Patient advised about exercise
+294691000000115.0,new,Transfer-degraded record entry
+296151000006115.0,new,Nursing procedure
+296171000006113.0,new,Application of dressing
+296211000006110.0,new,Nursing care blood sample taken
+298741000000112.0,new,Letter received
+305421000000112.0,new,Depression screening using questions
+306221000000119.0,new,Serum alanine aminotransferase level
+482291000000111.0,new,SMS text message sent to patient
+498521000006119.0,new,Attachment
+517221000006111.0,new,Blood chemistry
+518261000006116.0,new,Blood sample -> Lab NOS
+619931000006119.0,new,Diastolic arterial pressure
+620861000006119.0,new,Differential white cell count
+648521000006111.0,new,Erythrocyte sedimentation rate
+649841000006110.0,Smoking Status,Ex-smoker
+693461000006115.0,new,Musculoskeletal and connective tissue diseases
+712411000006117.0,new,Medication review
+714911000006118.0,new,MCH - Mean corpuscular haemoglobin
+714921000006114.0,new,MCHC - Mean corpuscular haemoglobin concentration
+714931000006112.0,new,MCV - Mean corpuscular volume
+752961000006115.0,new,Lab. procedure - general - NOS
+787121000006116.0,new,Ideal body weight
+790091000006115.0,new,Hypertension monitoring
+795331000006111.0,new,FBC - full blood count
+813551000006113.0,new,Haemoglobin estimation
+818011000006113.0,new,Diet health education
+906791000006114.0,new,[RFC] Minor illness
+976481000006110.0,new,GFR (glomerular filtration rate) calculated by abbreviated Modification of Diet in Renal Disease Study Group calculation
+1540241000006111.0,new,GFR (glomerular filtration rate) calculated by abbreviated Modification of Diet in Renal Disease Study Group calculation adjusted for African American origin
+1566301000006111.0,new,SMS message sent to patient
+1572871000006117.0,new,Awaiting clinical code migration to EMIS Web
+1700711000006113.0,Type 2 Diabetes (Hba1C Test Codes),Haemoglobin A1c level - International Federation of Clinical Chemistry and Laboratory Medicine standardised
+1712901000006111.0,new,Clinical document
+1762681000000119.0,new,Seen in community treatment room
+1771751000006112.0,new,Consultation for minor illness
+1877591000006115.0,new,Prescription request by patient
+1877601000006111.0,new,Prescription request by pharmacy
+1883581000006119.0,new,QAdmissions risk of emergency hospital admission in next 12 months
+1886201000006117.0,new,Clinical letter
+1942831000006114.0,new,eGFR (estimated glomerular filtration rate) using creatinine Chronic Kidney Disease Epidemiology Collaboration equation per 1.73 square metres
+2142081000000112.0,new,Seasonal influenza vaccination
+2335451000000113.0,new,Informing patient of named accountable general practitioner
+2344491000000115.0,Cholesterol screening,Serum non high density lipoprotein cholesterol level
+2367201000000110.0,new,Frailty Index score
+8085301000006112.0,new,SMS (short message service) text message sent to patient

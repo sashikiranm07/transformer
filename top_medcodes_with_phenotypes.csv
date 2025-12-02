@@ -1,0 +1,96 @@
+MedCodeId,is_new_phenotype,desc
+51268016.0,new,Neutrophil count
+64168014.0,Hypertension,Hypertensive disease
+70669012.0,new,Basophil count
+99042012.0,Hypertension,Essential hypertension
+100716012.0,new,Body mass index
+102928018.0,new,Platelet count
+112567012.0,new,Monocyte count
+119575019.0,new,Eosinophil count
+124165010.0,new,Lymphocyte count
+142934010.0,new,Influenza vaccination
+197761014.0,Diabetes,Type 2 diabetes mellitus
+253669010.0,new,Standing height
+253677014.0,new,Body weight
+254020017.0,new,Pulse rate
+254063019.0,new,O/E - blood pressure reading
+257472014.0,new,International normalised ratio
+258906017.0,new,Serum bilirubin level
+259037014.0,new,Corrected serum calcium level
+259232010.0,Cholesterol screening,Serum high density lipoprotein cholesterol level
+259233017.0,Cholesterol screening,Serum low density lipoprotein cholesterol level
+259250015.0,Cholesterol screening,Total cholesterol:HDL (high density lipoprotein) ratio
+264918015.0,new,Repeat prescription monitoring
+265637019.0,new,Patient review
+278130018.0,new,Serum albumin level
+282618010.0,new,Therapeutic prescription
+282619019.0,new,Drug prescription
+282653015.0,new,Medication review
+284446019.0,new,Serum sodium level
+285185014.0,new,Seen in GP's surgery
+285327012.0,new,Telephone encounter
+336258019.0,new,Advice about use of equipment
+373221019.0,new,Packed cell volume
+373708010.0,new,Serum aspartate aminotransferase level
+375550011.0,new,Urea and electrolytes level
+380389013.0,Serum creatinine tests,Serum creatinine level
+397732011.0,Smoking Status,Never smoked tobacco
+405410017.0,new,Large unstained cells
+409688019.0,new,Serum urea level
+411633013.0,new,Letter from consultant
+452036019.0,new,Letter encounter
+457223015.0,new,Blood sample taken
+457336018.0,new,Serum TSH (thyroid stimulating hormone) level
+457965015.0,new,Serum total bilirubin level
+457982018.0,new,Serum GGT (gamma-glutamyl transferase) level
+458249011.0,Cholesterol screening,Serum cholesterol/high density lipoprotein ratio
+458905016.0,new,Medication review done
+494597013.0,new,Urine microalbumin level
+1219389018.0,Serum creatinine tests,Laboratory test observable
+1221271018.0,new,Alcohol consumption
+1484985012.0,Cholesterol screening,Plasma total cholesterol level
+1484993012.0,new,Plasma potassium level
+1495289019.0,new,Liver function test
+1783521010.0,new,Haematocrit
+2548615018.0,new,Administrative procedure
+2554129018.0,new,Past medical history
+17611000000112.0,new,Administration
+62251000000110.0,new,Scanned document
+62921000000111.0,new,Item held as scanned document
+63301000000111.0,new,Referral letter
+63521000000111.0,new,Image (document)
+87901000000115.0,new,Comment note
+98461000006116.0,new,Total white cell count
+114311000006111.0,new,Systolic arterial pressure
+128011000000115.0,new,ALT/SGPT serum level
+132851000000110.0,new,Renal profile
+137851000000113.0,new,Medication review with patient
+144011000006117.0,new,Serum globulin level
+144451000006114.0,Cholesterol screening,Serum lipids level
+144821000006115.0,new,Serum potassium level
+145421000006116.0,new,Serum total protein
+145471000006115.0,Cholesterol screening,Serum triglycerides level
+150381000006115.0,new,Serum alkaline phosphatase level
+150871000006111.0,new,Serum calcium level
+150891000006112.0,new,Serum chloride level
+150921000006118.0,Cholesterol screening,Serum cholesterol level
+177731000006119.0,new,Rep.presc. monitoring NOS
+183211000006119.0,new,Red blood cell count
+187341000000114.0,new,Red blood cell distribution width
+306221000000119.0,new,Serum alanine aminotransferase level
+482291000000111.0,new,SMS text message sent to patient
+498521000006119.0,new,Attachment
+619931000006119.0,new,Diastolic arterial pressure
+648521000006111.0,new,Erythrocyte sedimentation rate
+714911000006118.0,new,MCH - Mean corpuscular haemoglobin
+714921000006114.0,new,MCHC - Mean corpuscular haemoglobin concentration
+714931000006112.0,new,MCV - Mean corpuscular volume
+795331000006111.0,new,FBC - full blood count
+813551000006113.0,new,Haemoglobin estimation
+824641000006115.0,new,History / symptoms
+976481000006110.0,new,GFR (glomerular filtration rate) calculated by abbreviated Modification of Diet in Renal Disease Study Group calculation
+1572871000006117.0,new,Awaiting clinical code migration to EMIS Web
+1700711000006113.0,Type 2 Diabetes (Hba1C Test Codes),Haemoglobin A1c level - International Federation of Clinical Chemistry and Laboratory Medicine standardised
+1712901000006111.0,new,Clinical document
+2142081000000112.0,new,Seasonal influenza vaccination
+2367201000000110.0,new,Frailty Index score
