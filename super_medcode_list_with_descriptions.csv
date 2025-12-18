@@ -1,0 +1,254 @@
+code,term
+635771000006113,Echocardiogram ejection fraction
+374013010,Left ventricular ejection fraction
+5292721000006113,LVEF - Left ventricular ejection fraction
+1000731000000107,Serum creatinine level
+1000981000000109,Corrected plasma creatinine level
+1000991000000106,Corrected serum creatinine level
+1001011000000107,Plasma creatinine level
+1106601000000100,Substance concentration of creatinine in plasma
+1107001000000108,Substance concentration of creatinine in serum
+1109421000000104,Substance concentration of creatinine in plasma using colorimetric analysis
+1109431000000102,Substance concentration of creatinine in plasma using enzymatic analysis
+1109441000000106,Substance concentration of creatinine in serum using colorimetric analysis
+1109451000000109,Substance concentration of creatinine in serum using enzymatic analysis
+1092031000000108,Ex-smoker amount unknown
+1092041000000104,Ex-very heavy smoker (40+/day)
+1092071000000105,Ex-heavy smoker (20-39/day)
+1092091000000109,Ex-moderate smoker (10-19/day)
+1092111000000104,Ex-light smoker (1-9/day)
+1092131000000107,Ex-trivial smoker (<1/day)
+160617001,Stopped smoking
+160620009,Ex-pipe smoker
+160621008,Ex-cigar smoker
+160625004,Date ceased smoking
+228486009,Time since stopped smoking
+266921000,Ex-trivial cigarette smoker (<1/day)
+266922007,Ex-light cigarette smoker (1-9/day)
+266923002,Ex-moderate cigarette smoker (10-19/day)
+266924008,Ex-heavy cigarette smoker (20-39/day)
+266925009,Ex-very heavy cigarette smoker (40+/day)
+266928006,Ex-cigarette smoker amount unknown
+281018007,Ex-cigarette smoker
+360890004,Intolerant ex-smoker
+360900008,Aggressive ex-smoker
+48031000119106,Ex-smoker for more than 1 year
+492191000000103,Ex roll-up cigarette smoker
+53896009,Tolerant ex-smoker
+735112005,Date ceased using moist tobacco
+735128000,Ex-smoker for less than 1 year
+8517006,Ex-smoker
+134406006,Smoking reduced
+160603005,Light cigarette smoker (1-9 cigs/day)
+160604004,Moderate cigarette smoker (10-19 cigs/day)
+160605003,Heavy cigarette smoker (20-39 cigs/day)
+160606002,Very heavy cigarette smoker (40+ cigs/day)
+160612007,Keeps trying to stop smoking
+160613002,Admitted tobacco consumption possibly untrue
+160616005,Trying to give up smoking
+160619003,Rolls own cigarettes
+203191000000107,Wants to stop smoking
+225934006,Smokes in bed
+230056004,Cigarette consumption
+230057008,Cigar consumption
+230058003,Pipe tobacco consumption
+230059006,Occasional cigarette smoker
+230060001,Light cigarette smoker
+230062009,Moderate cigarette smoker
+230063004,Heavy cigarette smoker
+230064005,Very heavy cigarette smoker
+230065006,Chain smoker
+266918002,Tobacco smoking consumption
+266920004,Trivial cigarette smoker (less than one cigarette/day)
+266929003,Smoking started
+308438006,Smoking restarted
+394871007,Thinking about stopping smoking
+394872000,Ready to stop smoking
+394873005,Not interested in stopping smoking
+401159003,Reason for restarting smoking
+413173009,Minutes from waking to first tobacco consumption
+428041000124106,Occasional tobacco smoker
+446172000,Failed attempt to stop smoking
+449868002,Smokes tobacco daily
+56578002,Moderate smoker (20 or less per day)
+56771006,Heavy smoker (over 20 per day)
+59978006,Cigar smoker
+65568007,Cigarette smoker
+77176002,Smoker
+82302008,Pipe smoker
+836001000000109,Waterpipe tobacco consumption
+1011481000000105,Estimated glomerular filtration rate using creatinine Chronic Kidney Disease Epidemiology Collaboration equation per 1.73 square metres
+1011491000000107,Estimated glomerular filtration rate using cystatin C Chronic Kidney Disease Epidemiology Collaboration equation per 1.73 square metres
+1020291000000106,Glomerular filtration rate calculated by abbreviated Modification of Diet in Renal Disease Study Group calculation
+80274001,Glomerular filtration rate
+857971000000104,Estimated glomerular filtration rate using Chronic Kidney Disease Epidemiology Collaboration formula
+963601000000106,Estimated glomerular filtration rate using cystatin C Chronic Kidney Disease Epidemiology Collaboration equation
+963621000000102,Estimated glomerular filtration rate using creatinine Chronic Kidney Disease Epidemiology Collaboration equation
+996231000000108,Glomerular filtration rate calculated by abbreviated Modification of Diet in Renal Disease Study Group calculation adjusted for African American origin
+139985004,O/E - weight
+162763007,On examination - weight
+248341004,General weight finding
+248345008,Body weight
+27113001,Body weight
+271604008,Weight finding
+301333006,Finding of measures of body weight
+363808001,Measured body weight
+424927000,Body weight with shoes
+425024002,Body weight without shoes
+735395000,Current body weight
+784399000,Self reported body weight
+139977008,O/E - height
+14456009,Measuring height of patient
+162755006,On examination - height
+248327008,General finding of height
+248333004,Standing height
+50373000,Body height measure
+1902631000006119,Serum N-terminal pro B-type natriuretic peptide concentration
+2533372019,N terminal pro-brain natriuretic peptide level
+1902641000006112,Plasma N-terminal pro B-type natriuretic peptide concentration
+1484949012,Brain natriuretic peptide level
+2478530017,Plasma B natriuretic peptide level
+2338751000000114,Serum B-type natriuretic peptide concentration
+1780183016,Standing diastolic blood pressure
+2159156012,Sitting diastolic blood pressure
+2159158013,Lying diastolic blood pressure
+1808021000006115,Diastolic blood pressure - left arm
+1808051000006112,Diastolic blood pressure - right arm
+2418921000000115,Baseline diastolic blood pressure
+5527211000006110,Diastolic blood pressure
+125231000006119,Standing Diastolic Bp
+11924381000006114,O/E - Diastolic BP reading
+1780183016,Standing diastolic blood pressure
+2159156012,Sitting diastolic blood pressure
+2159158013,Lying diastolic blood pressure
+1808021000006115,Diastolic blood pressure - left arm
+1808051000006112,Diastolic blood pressure - right arm
+2418921000000115,Baseline diastolic blood pressure
+5527211000006110,Diastolic blood pressure
+125231000006119,Standing Diastolic Bp
+11924381000006114,O/E - Diastolic BP reading
+1780183016,Standing diastolic blood pressure
+2159156012,Sitting diastolic blood pressure
+2159158013,Lying diastolic blood pressure
+1808021000006115,Diastolic blood pressure - left arm
+1808051000006112,Diastolic blood pressure - right arm
+2418921000000115,Baseline diastolic blood pressure
+5527211000006110,Diastolic blood pressure
+125231000006119,Standing Diastolic Bp
+11924381000006114,O/E - Diastolic BP reading
+1780183016,Standing diastolic blood pressure
+2159156012,Sitting diastolic blood pressure
+2159158013,Lying diastolic blood pressure
+1808021000006115,Diastolic blood pressure - left arm
+1808051000006112,Diastolic blood pressure - right arm
+2418921000000115,Baseline diastolic blood pressure
+5527211000006110,Diastolic blood pressure
+125231000006119,Standing Diastolic Bp
+11924381000006114,O/E - Diastolic BP reading
+1780183016,Standing diastolic blood pressure
+2159156012,Sitting diastolic blood pressure
+2159158013,Lying diastolic blood pressure
+1808021000006115,Diastolic blood pressure - left arm
+1808051000006112,Diastolic blood pressure - right arm
+2418921000000115,Baseline diastolic blood pressure
+5527211000006110,Diastolic blood pressure
+125231000006119,Standing Diastolic Bp
+11924381000006114,O/E - Diastolic BP reading
+1780183016,Standing diastolic blood pressure
+2159156012,Sitting diastolic blood pressure
+2159158013,Lying diastolic blood pressure
+1808021000006115,Diastolic blood pressure - left arm
+1808051000006112,Diastolic blood pressure - right arm
+2418921000000115,Baseline diastolic blood pressure
+5527211000006110,Diastolic blood pressure
+125231000006119,Standing Diastolic Bp
+11924381000006114,O/E - Diastolic BP reading
+1780183016,Standing diastolic blood pressure
+2159156012,Sitting diastolic blood pressure
+2159158013,Lying diastolic blood pressure
+1808021000006115,Diastolic blood pressure - left arm
+1808051000006112,Diastolic blood pressure - right arm
+2418921000000115,Baseline diastolic blood pressure
+5527211000006110,Diastolic blood pressure
+125231000006119,Standing Diastolic Bp
+11924381000006114,O/E - Diastolic BP reading
+1005681000000107,Serum high density lipoprotein cholesterol level
+1010581000000101,Plasma high density lipoprotein cholesterol level
+1026451000000102,Serum fasting high density lipoprotein cholesterol level
+1026461000000104,Serum random high density lipoprotein cholesterol level
+1028831000000106,Plasma random high density lipoprotein cholesterol level
+1028841000000102,Plasma fasting high density lipoprotein cholesterol level
+1107661000000104,Substance concentration of high density lipoprotein cholesterol in plasma
+1107681000000108,Substance concentration of high density lipoprotein cholesterol in serum
+1005671000000105,Serum cholesterol level
+1017161000000104,Plasma total cholesterol level
+1083761000000106,Serum fasting total cholesterol level
+1106531000000105,Substance concentration of cholesterol in plasma
+1106541000000101,Substance concentration of cholesterol in serum
+850981000000101,Cholesterol level
+853681000000104,Total cholesterol level
+994351000000103,Serum total cholesterol level
+1089491000000108,Heart apex beat rate
+162986007,On examination - pulse rate
+364075005,Heart rate
+422119006,Heart rate measured at brachial artery
+429525003,Heart rate measured at dorsalis pedis artery
+429614003,Heart rate measured at posterior tibial artery
+78564009,Heart rate measured at systemic artery
+843941000000100,Radial pulse rate
+8499008,"Pulse, function"
+928001000000104,Baseline heart rate
+1001371000000100,Serum C reactive protein level
+999651000000107,Plasma C reactive protein
+1106741000000105,Mass concentration of C reactive protein in serum
+1106731000000101,Mass concentration of C reactive protein in plasma
+1000661000000107,Serum sodium level
+1107871000000107,Substance concentration of sodium in serum
+1017381000000106,Plasma sodium level
+1107861000000100,Substance concentration of sodium in plasma
+1012681000000101,Blood sodium level
+1107861000000100,Substance concentration of sodium in plasma
+1017381000000106,Plasma sodium level
+1107871000000107,Substance concentration of sodium in serum
+1000661000000107,Serum sodium level
+1022431000000105,Haemoglobin estimation
+1107511000000100,Mass concentration of haemoglobin in blood
+1107531000000108,Substance concentration of haemoglobin in blood
+1003671000000109,Haemoglobin A1c level
+144176003,Haemoglobin A1c level
+166902009,Haemoglobin A1c level
+313835008,Hemoglobin A1c measurement aligned to the Diabetes Control and Complications Trial
+365845005,Hemoglobin A1C - diabetic control finding
+371981000000106,Haemoglobin A1c measurement - International Federation of Clinical Chemistry and Laboratory Medicine standardised
+43396009,Hemoglobin A1c measurement
+491841000000105,Haemoglobin A1c level
+567641000000108,Haemoglobin A1C - diabetic control NOS
+999791000000106,Haemoglobin A1c level - International Federation of Clinical Chemistry and Laboratory Medicine standardised
+997671000000106,Blood glucose level
+997681000000108,Fasting blood glucose level
+1003131000000101,Serum fasting glucose level
+1003141000000105,Plasma fasting glucose level
+1010611000000107,Serum glucose level
+1010671000000102,Plasma glucose level
+1028881000000105,Serum random glucose level
+1031331000000106,Plasma random glucose level
+1780183016,Standing diastolic blood pressure
+2159156012,Sitting diastolic blood pressure
+2159158013,Lying diastolic blood pressure
+1808021000006115,Diastolic blood pressure - left arm
+1808051000006112,Diastolic blood pressure - right arm
+2418921000000115,Baseline diastolic blood pressure
+5527211000006110,Diastolic blood pressure
+125231000006119,Standing Diastolic Bp
+400974009,Standing systolic blood pressure
+407554009,Sitting systolic blood pressure
+407556006,Lying systolic blood pressure
+1808011000006107,Systolic blood pressure - left arm
+1808041000006106,Systolic blood pressure - right arm
+716579001,Baseline systolic blood pressure
+72313002,Systolic blood pressure
+271649006,Systolic blood pressure
+251070002,Non-invasive systolic arterial pressure
+125251000006105,Standing Systolic Bp
+163030003,O/E - Systolic BP reading
+11924381000006114,O/E - Diastolic BP reading
