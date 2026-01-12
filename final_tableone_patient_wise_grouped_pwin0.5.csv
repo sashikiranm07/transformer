@@ -1,0 +1,36 @@
+,,Grouped by hf_case,Grouped by hf_case,Grouped by hf_case,Grouped by hf_case,Grouped by hf_case
+,,Missing,Overall,Case,Control,P-Value
+n,,,18043,10271,7772,
+"age_on_obsdate(years), mean (SD)",,0,71.0 (12.3),70.8 (13.1),71.2 (11.3),0.050
+"gender, n (%)",F,,8474 (47.0),4814 (46.9),3660 (47.1),0.779
+"gender, n (%)",M,,9569 (53.0),5457 (53.1),4112 (52.9),
+"phenotype_name_Atrial Fibrillation, n (%)",0,,15219 (84.3),7965 (77.5),7254 (93.3),<0.001
+"phenotype_name_Atrial Fibrillation, n (%)",1,,2824 (15.7),2306 (22.5),518 (6.7),
+"phenotype_name_Cholesterol screening, n (%)",0,,5812 (32.2),3240 (31.5),2572 (33.1),0.029
+"phenotype_name_Cholesterol screening, n (%)",1,,12231 (67.8),7031 (68.5),5200 (66.9),
+"phenotype_name_Congestive Heart Disease, n (%)",0,,15919 (88.2),8147 (79.3),7772 (100.0),<0.001
+"phenotype_name_Congestive Heart Disease, n (%)",1,,2124 (11.8),2124 (20.7),0 (0.0),
+"phenotype_name_Diabetes, n (%)",0,,15166 (84.1),8274 (80.6),6892 (88.7),<0.001
+"phenotype_name_Diabetes, n (%)",1,,2877 (15.9),1997 (19.4),880 (11.3),
+"phenotype_name_Hypertension, n (%)",0,,10739 (59.5),5396 (52.5),5343 (68.7),<0.001
+"phenotype_name_Hypertension, n (%)",1,,7304 (40.5),4875 (47.5),2429 (31.3),
+"phenotype_name_Ischaemic Heart Disease, n (%)",0,,13426 (74.4),6679 (65.0),6747 (86.8),<0.001
+"phenotype_name_Ischaemic Heart Disease, n (%)",1,,4617 (25.6),3592 (35.0),1025 (13.2),
+"phenotype_name_Myocardial Infarction, n (%)",0,,16258 (90.1),8725 (84.9),7533 (96.9),<0.001
+"phenotype_name_Myocardial Infarction, n (%)",1,,1785 (9.9),1546 (15.1),239 (3.1),
+"phenotype_name_Serum creatinine tests, n (%)",0,,4983 (27.6),2595 (25.3),2388 (30.7),<0.001
+"phenotype_name_Serum creatinine tests, n (%)",1,,13060 (72.4),7676 (74.7),5384 (69.3),
+"phenotype_name_Smoking Status, n (%)",0,,4742 (26.3),2080 (20.3),2662 (34.3),<0.001
+"phenotype_name_Smoking Status, n (%)",1,,13301 (73.7),8191 (79.7),5110 (65.7),
+"phenotype_name_Type 2 Diabetes (Exclusion Codes), n (%)",0,,18005 (99.8),10243 (99.7),7762 (99.9),0.054
+"phenotype_name_Type 2 Diabetes (Exclusion Codes), n (%)",1,,38 (0.2),28 (0.3),10 (0.1),
+"phenotype_name_Type 2 Diabetes (Hba1C Test Codes), n (%)",0,,11604 (64.3),6609 (64.3),4995 (64.3),0.927
+"phenotype_name_Type 2 Diabetes (Hba1C Test Codes), n (%)",1,,6439 (35.7),3662 (35.7),2777 (35.7),
+"phenotype_name_blood_pressure, n (%)",0,,17654 (97.8),10036 (97.7),7618 (98.0),0.176
+"phenotype_name_blood_pressure, n (%)",1,,389 (2.2),235 (2.3),154 (2.0),
+"phenotype_name_bnp, n (%)",0,,17434 (96.6),9854 (95.9),7580 (97.5),<0.001
+"phenotype_name_bnp, n (%)",1,,609 (3.4),417 (4.1),192 (2.5),
+"phenotype_name_echo, n (%)",0,,17911 (99.3),10153 (98.9),7758 (99.8),<0.001
+"phenotype_name_echo, n (%)",1,,132 (0.7),118 (1.1),14 (0.2),
+"phenotype_name_null, n (%)",0,,36 (0.2),22 (0.2),14 (0.2),0.734
+"phenotype_name_null, n (%)",1,,18007 (99.8),10249 (99.8),7758 (99.8),
